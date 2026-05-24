@@ -92,5 +92,10 @@ This system identifies Low productivity students **before** grades drop.
 
 ---
 
+## Data set used 
+**Social Media Addiction vs Productivity Dataset (Kaggle)**
+https://www.kaggle.com/datasets/asifxzaman/social-media-addiction-vs-productivity-dataset?res
+ource=download
+
 *Built using the AI Studio from the Altair RapidMiner Platform*  
 *Garima Patel · KLE Technological University · Xpecto'26*
